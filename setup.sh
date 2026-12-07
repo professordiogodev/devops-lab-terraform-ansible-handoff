@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Prepares your machine for the lab. Run:  ./setup.sh   (creates nothing in AWS)
 set -u
+if [ "$(id -u)" -eq 0 ] && [ -n "${SUDO_USER:-}" ]; then echo "Run this without sudo: ./setup.sh (with sudo, the files it creates belong to root)." >&2; exit 1; fi
 cd "$(dirname "$0")"
 bad=0
 for c in aws terraform ansible ansible-inventory git ssh-keygen curl; do

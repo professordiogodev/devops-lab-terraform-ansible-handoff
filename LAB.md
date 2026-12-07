@@ -32,6 +32,8 @@ Fork this repository, clone your fork, and run:
 ./setup.sh
 ```
 
+Run it **without** `sudo`.
+
 It checks your tools, clones Pollie's web app into `pollie/`, creates an SSH key in `keys/` and writes your public IP into `terraform/terraform.tfvars` (not committed). **It creates nothing in AWS.**
 
 If it complains about `boto3`: the dynamic inventory plugin runs inside Ansible's own Python, and that Python needs `boto3`. The message tells you the exact command for your installation.
