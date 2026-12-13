@@ -31,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=3c626cca" width="300" alt="A server replaced and found again by tag instead of by address"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=e979fe5f" width="300" alt="A server replaced and found again by tag instead of by address"></p>
 
 Last time, Ansible's list of servers was a text file with two IP addresses pasted by hand. A server was replaced, its IP changed, nobody updated the file, and Nginx spent a day sending traffic to a machine that no longer existed. Pollie's site needs two servers: a **web** server for the public and an **app** server that only the web server may talk to.
 
